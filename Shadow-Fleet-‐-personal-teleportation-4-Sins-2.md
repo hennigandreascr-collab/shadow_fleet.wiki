@@ -60,7 +60,7 @@ They pick violence as the ultimate means to their forceful disarmament of all op
 
 Their war cry : "NOW IT IS MINE!"
 
-## The smuggles : boundless commerce
+## The smugglers : boundless commerce
 They are an offshot of the "TEC enclave" and play it save.
 
 Why destroying weapons? Without resources, there is no building of weapons.
