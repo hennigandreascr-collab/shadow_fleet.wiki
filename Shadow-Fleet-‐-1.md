@@ -1,0 +1,21 @@
+# The factions: Corsairs / Smugglers
+Almost immediately came the disagreement about the ways to end the war and two factions formed:
+- The corsair use teleportation for violent disarmament, arguing that enough is enough.
+- The smugglers pursue boundless commerce to outgrow everybody else.
+
+## The corsairs : pirate crusaders
+They inherit a lot from the "TEC primacy" and triple down on it.
+
+They pick violence as the ultimate means to their forceful disarmament of all opponents.
+
+Their war cry : "NOW IT IS MINE!"
+
+## The smugglers : boundless commerce
+They are an offshot of the "TEC enclave" and play it save.
+
+Why destroying weapons? Without resources, there is no building of weapons.
+
+Let everybody have, what is needed: "Contraband for everybody!"
+
+
+
