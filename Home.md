@@ -66,7 +66,3 @@ They are an offshot of the "TEC enclave" and play it save.
 Why destroying weapons? Without resources, there is no building of weapons.
 
 Let everybody have, what is needed: "Contraband for everybody!"
-
-
-
-Welcome to the shadow_fleet wiki!
