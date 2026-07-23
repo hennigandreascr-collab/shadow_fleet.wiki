@@ -1,3 +1,6 @@
+# The race : Shadows, die "Teleporter Ascension Union"
+
+
 # The factions: Corsairs / Smugglers
 Almost immediately came the disagreement about the ways to end the war and two factions formed:
 - The corsair use teleportation for violent disarmament, arguing that enough is enough.
