@@ -1,5 +1,11 @@
 # The race : Shadows, die "Teleporter Ascension Union"
 
+## Things both research
+- Rescue
+- Dignity
+- Honor
+- Glory
+- Triumph
 
 # The factions: Corsairs / Smugglers
 Almost immediately came the disagreement about the ways to end the war and two factions formed:
@@ -13,6 +19,16 @@ They pick violence as the ultimate means to their forceful disarmament of all op
 
 Their war cry : "NOW IT IS MINE!"
 
+### TAU corsairs are special
+
+### Things only TAU corsairs build
+- Constructor cruiser
+- planet shield structure 
+
+### Things only corsairs research
+- Unlock: Teleport Scouts
+
+
 ## The smugglers : boundless commerce
 They are an offshot of the "TEC enclave" and play it save.
 
@@ -20,5 +36,14 @@ Why destroying weapons? Without resources, there is no building of weapons.
 
 Let everybody have, what is needed: "Contraband for everybody!"
 
+### TAU smugglers are special
+
+### Things only TAU smugglers build
+- planetary shield planet item
+- trade corvettes
+
+### Things smugglers research differently
+- Orbital Extraction
+- Interplanetary Transit
 
 
