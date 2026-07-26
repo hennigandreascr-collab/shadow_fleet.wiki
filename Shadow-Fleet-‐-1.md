@@ -28,6 +28,8 @@ Their war cry : "NOW IT IS MINE!"
 ### Things only corsairs research
 - Unlock: Teleport Scouts
 
+### Things corsairs research differently
+- Insurgence
 
 ## The smugglers : boundless commerce
 They are an offshot of the "TEC enclave" and play it save.
