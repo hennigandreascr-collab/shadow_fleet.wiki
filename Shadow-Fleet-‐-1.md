@@ -1,11 +1,20 @@
 # The race : Shadows, die "Teleporter Ascension Union"
+The in-game-help functionality is amazing and should be consulted on top on the contents of this wiki.
 
-## Things both research
+## Things both factions research
 - Rescue
 - Dignity
 - Honor
 - Glory
 - Triumph
+
+These are the steps the TAU factions have to go through as a society to reach the acceptance inside their new home.
+
+### Rescue
+### Dignity
+### Honor
+### Glory
+### Triumph
 
 # The factions: Corsairs / Smugglers
 Almost immediately came the disagreement about the ways to end the war and two factions formed:
@@ -25,11 +34,15 @@ Their war cry : "NOW IT IS MINE!"
 - Constructor cruiser
 - planet shield structure 
 
+#### Constructor cruiser
+
+#### planet shield structure
+
 ### Things only corsairs research
-- Unlock: Teleport Scouts
+#### Unlock: Teleport Scouts
 
 ### Things corsairs research differently
-- Insurgence
+#### Insurgence
 
 ## The smugglers : boundless commerce
 They are an offshot of the "TEC enclave" and play it save.
@@ -41,11 +54,11 @@ Let everybody have, what is needed: "Contraband for everybody!"
 ### TAU smugglers are special
 
 ### Things only TAU smugglers build
-- planetary shield planet item
-- trade corvettes
+#### planetary shield planet item
+#### trade corvettes
 
 ### Things smugglers research differently
-- Orbital Extraction
-- Interplanetary Transit
+#### Orbital Extraction
+#### Interplanetary Transit
 
 
