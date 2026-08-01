@@ -34,12 +34,19 @@ Their war cry : "NOW IT IS MINE!"
 - Constructor cruiser
 - planet shield structure 
 
-#### Constructor cruiser
+#### Constructor cruisers
+Instead of fragile nimble construction corvettes the corsairs use heavy cruiser hulls for constructing structures.
+
+The "population center unlock" rearch subject unlocks heavy autocannon weaponry for those civilian ships.
+
+The "population center upgrade" rearch subject unlocks unlocks their construction by heavy factories. 
 
 #### planet shield structure
+Crusaders extracted the planetary shielding from the Argonev starbases into selfcontained planetary structures. 
 
 ### Things only corsairs research
 #### Unlock: Teleport Scouts
+#### Unlock: planet shield structure
 
 ### Things corsairs research differently
 #### Insurgence
@@ -55,7 +62,11 @@ Let everybody have, what is needed: "Contraband for everybody!"
 
 ### Things only TAU smugglers build
 #### planetary shield planet item
+Smugglers extracted the planetary shielding from the Argonev starbases into selfcontained planetary item. 
+
 #### trade corvettes
+Smugglers retrofit Prova-Scout-corvettes as trade ships.
+Thy profit from "infallible phase jumps"
 
 ### Things smugglers research differently
 #### Orbital Extraction
