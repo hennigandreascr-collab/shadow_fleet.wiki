@@ -11,10 +11,25 @@ The in-game-help functionality is amazing and should be consulted on top on the 
 These are the steps the TAU factions have to go through as a society to reach the acceptance inside their new home.
 
 ### Rescue
+The TAU have settled themselves in the infrastructure of a world with hard problems.
+
+No repression, no man hunting on this world - just business.
+
 ### Dignity
+Getting by and no nasty looks come from the neighbours.
+
+Nice.
+
 ### Honor
+Teleporters now ccontribute meaningfully and everybody notes it
+
 ### Glory
+Teleporters now ccontribute substantiallly and some praised it.
+
 ### Triumph
+Teleporters carrying their people through the war.
+
+And nobody can deny it ever any more.
 
 # The factions: Corsairs / Smugglers
 Almost immediately came the disagreement about the ways to end the war and two factions formed:
