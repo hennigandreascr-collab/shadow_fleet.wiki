@@ -37,7 +37,7 @@ Their war cry : "NOW IT IS MINE!"
 #### Constructor cruisers
 Instead of fragile nimble construction corvettes the corsairs use heavy cruiser hulls for constructing structures.
 
-The "population center unlock" rearch subject unlocks heavy autocannon weaponry for those civilian ships.
+The "Interplanetary Transit" rearch subject unlocks heavy autocannon weaponry for those civilian ships.
 
 The "population center upgrade" rearch subject unlocks unlocks their construction by heavy factories. 
 
