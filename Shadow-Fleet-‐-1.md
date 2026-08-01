@@ -45,11 +45,21 @@ The "population center upgrade" rearch subject unlocks unlocks their constructio
 Crusaders extracted the planetary shielding from the Argonev starbases into selfcontained planetary structures. 
 
 ### Things only corsairs research
+
 #### Unlock: Teleport Scouts
+Corsair teleporters constitute their culture and start reporting back to their community.
+Now their faction has eyes and hands in every gravity well, where corsair culture dominates.
+
 #### Unlock: planet shield structure
+Crusaders learn, how to the planetary shielding from the Argonev starbases
+
+and then build a planetary structure around this ability. 
 
 ### Things corsairs research differently
 #### Insurgence
+The corsair inspire insurgences more often, but weaker than the TEC primacy.
+
+For undefended worlds this is often times more than enough.
 
 ## The smugglers : boundless commerce
 They are an offshot of the "TEC enclave" and play it save.
