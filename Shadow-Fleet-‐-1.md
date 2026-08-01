@@ -79,7 +79,13 @@ Smugglers retrofit Prova-Scout-corvettes as trade ships.
 Thy profit from "infallible phase jumps"
 
 ### Things smugglers research differently
-#### Orbital Extraction
-#### Interplanetary Transit
+Smugglers use personal teleportation and the generated culture to enhance the resource gathering:
+
+#### Orbital Extraction / Interplanetary Transit
+Enhance
+- credit income
+- metal mining
+- crystal mining
+
 
 
