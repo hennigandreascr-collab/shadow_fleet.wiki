@@ -75,6 +75,11 @@ and then build a planetary structure around this ability.
 The corsair inspire insurgences more often, but weaker than the TEC primacy.
 
 For undefended worlds this is often times more than enough.
+#### Interplanetary Transit
+This research unlock the weaponry on the construction cruisers of the corsairs.
+
+##### Transit Taxation Policy
+This research project unlocks the construction of construction cruisers in heavy factories.
 
 ## The smugglers : boundless commerce
 They are an offshot of the "TEC enclave" and play it save.
