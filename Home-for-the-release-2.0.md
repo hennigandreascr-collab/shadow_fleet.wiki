@@ -1,5 +1,9 @@
 # The Mod(ification) on mod.io
 The Mod is delivered by mod.io right [here](https://mod.io/g/sins2/m/shadow-fleet-personal-teleportation-4-sins-2)
+
+# Sins2 2.0 make the original mod obsolete
+Here ist the [old release page](https://github.com/hennigandreascr-collab/shadow_fleet/wiki/OBSOLETE-:-Shadow-Fleet-%E2%80%90-1)
+
 # Personal teleportation
 Personal teleportation is the topic of Alfred Besters novel [The Stars My Destination @ Wikipedia](https://en.wikipedia.org/wiki/The_Stars_My_Destination)
 and as "apparition and disapparition" in the books of J.K.Rowlings.
@@ -41,30 +45,12 @@ They all improve their teleportation skills together in huge social research pro
 
 Shadows spread their culture by themselves by mere presence. No multimedia center is needed.
 
-The research projects, that increases the cultur footprint of the shadow fleet, are
-- Rescue
-- Dignity
-- Honor
-- Glory
-- Triumph
-
 No teleporter can afford any moral ground. Period. They have no other choice.
+Same goes for pickyness in housing. They dig in innfrastructure out of sight of normal human beeings.
 
-# The factions: Corsairs / Smugglers
-Almost immediately came the disagreement about the ways to end the war and two factions formed:
-- The corsair use teleportation for violent disarmament, arguing that enough is enough.
-- The smugglers pursue boundless commerce to outgrow everybody else.
+# No more The factions: Corsairs / Smugglers unite into the "Shadows"
+As colorful as they are, they are not good for adapting the mod to new changes.
 
-## The corsairs : pirate crusaders
-They inherit a lot from the "TEC primacy" and triple down on it.
-
-They pick violence as the ultimate means to their forceful disarmament of all opponents.
-
-Their war cry : "NOW IT IS MINE!"
-
-## The smugglers : boundless commerce
-They are an offshot of the "TEC enclave" and play it save.
-
-Why destroying weapons? Without resources, there is no building of weapons.
-
-Let everybody have, what is needed: "Contraband for everybody!"
+- I merged the player level setting into one player. 
+- I made the orbital cannon work.
+- I left innovation for later.
