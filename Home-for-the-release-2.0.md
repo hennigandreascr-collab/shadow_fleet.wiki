@@ -19,11 +19,17 @@ The results convinced the investors, that this is giving any party a literal edg
 
 But Personal teleportation was very unwelcomed in the realm of the Traders
 and those, who developed this skill were supressed and outlawed and hunted
-and driven into the criminal underground.
+and driven into the (criminal) underground.
 
-But they found places to make their home and rise up as the "Teleporter Ascension Union" (TAU):
+One another explanation for hiding in existing infrastructure is shown in the video : 
+[Why The Wizarding World NEVER Built Their Own Cities?](https://www.youtube.com/watch?v=OpnEQhd3Lys)
 
-The infrastructure of the planets became their home.
+And they found places to make their home and rise up as the "Teleporter Ascension Union" (TAU):
+
+The infrastructure of the planets became their home and grows with every dveloped track of a planet
+and every planetary item and planetary structure.
+
+Teleporters do not need "interstellar networks" to spread their culture, they do this with just their presence.
 
 # How personal teleportation shows up in Sins2 : Culture
 The culture of Sins2 is visible as a player colour on the rims of gravity wells and phase lanes.
