@@ -34,7 +34,7 @@ The infrastructure of the planets houses their homes and institutions and those 
 - planetary structure.
 
 Teleporters do not need "interstellar networks" to spread their culture, they do this with just their presence,
-but absolutely cannot afford to make the traders suspicious behind they hide.
+but absolutely cannot afford to make the traders behind they hide suspicious.
 
 # How personal teleportation shows up in Sins2 : Culture
 The culture of Sins2 is visible as a player colour on the rims of gravity wells and phase lanes.
