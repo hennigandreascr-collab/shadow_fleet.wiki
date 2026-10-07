@@ -24,12 +24,17 @@ and driven into the (criminal) underground.
 One another explanation for hiding in existing infrastructure is shown in the video : 
 [Why The Wizarding World NEVER Built Their Own Cities?](https://www.youtube.com/watch?v=OpnEQhd3Lys)
 
-And they found places to make their home and rise up as the "Teleporter Ascension Union" (TAU):
+Teleporters are WAY less powerfull than the wizards of J.K.Rowlings and have to go even further into hiding.
+But they are WAY more ambitious than those nice friendly death eaters.
 
-The infrastructure of the planets became their home and grows with every dveloped track of a planet
-and every planetary item and planetary structure.
+And so they search and found places to make their home and rise up as the "Teleporter Ascension Union" (TAU).
+The infrastructure of the planets houses their homes and institutions and those grow with every 
+- dveloped track of a planet
+- planetary item 
+- planetary structure.
 
-Teleporters do not need "interstellar networks" to spread their culture, they do this with just their presence.
+Teleporters do not need "interstellar networks" to spread their culture, they do this with just their presence,
+but absolutely cannot afford to make the traders suspicious behind they hide.
 
 # How personal teleportation shows up in Sins2 : Culture
 The culture of Sins2 is visible as a player colour on the rims of gravity wells and phase lanes.
