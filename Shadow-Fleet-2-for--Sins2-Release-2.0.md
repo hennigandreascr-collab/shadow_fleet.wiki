@@ -1,4 +1,15 @@
-# Rebuilt from ground up
+# Refined 2.1.1
+Return of the "constructor cruiser" with "interplanetary transport".
+This affordable and plentyfull defender of all the little systems and lonely starbases.
+
+"Extreme xenopobia" gives all the culture benefits in the civil tier 1.
+
+# Refined 2.1.0
+A piracy item added: Shadows build the pirate galleon.
+
+A unit item for more units: starbase self destruction for all the capital ships
+
+# Rebuilt from ground up 2.0.0
 
 Unfortunately the changes made for Sins2 Release 2.0 leave no room for salvaging the Mod-Version 1.0.
 
