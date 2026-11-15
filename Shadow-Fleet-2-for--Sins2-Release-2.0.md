@@ -4,6 +4,9 @@ This affordable and plentyfull defender of all the little systems and lonely sta
 
 "Extreme xenopobia" gives all the culture benefits in the civil tier 1.
 
+All the ship building structures are "ship shooting defense platforms",
+that are found in the defense structures part of the build screen.
+
 # Refined 2.1.0
 A piracy item added: Shadows build the pirate galleon.
 
