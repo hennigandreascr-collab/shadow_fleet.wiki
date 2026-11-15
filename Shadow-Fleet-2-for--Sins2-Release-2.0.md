@@ -6,6 +6,9 @@ This affordable and plentyfull defender of all the little systems and lonely sta
 
 All the ship building structures are "ship shooting defense platforms",
 that are found in the defense structures part of the build screen.
+- light factory
+- heavy factory
+- titan foundry
 
 # Refined 2.1.0
 A piracy item added: Shadows build the pirate galleon.
