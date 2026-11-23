@@ -11,6 +11,9 @@ Otherwise these benefits do not come to bear in the "unfair" difficulty.
 ## Titan and super capital ship cuddle up in the titan build group
 
 ## The counter cruiser enters the stage
+The counter cruiser is a stripped down KOL battle cruiser.
+No abilities, no antimatter, no experience, no need for exotic resources.
+
 
 # Refined 2.1.1
 
