@@ -8,6 +8,10 @@ This is the affordable and plentyfull defender of all the little systems and lon
 ## "Extreme xenopobia" gives all the culture benefits in the civil tier 1.
 Otherwise these benefits do not come to bear in the "unfair" difficulty.
 
+## Titan and super capital ship cuddle up in the titan build group
+
+## The counter cruiser enters the stage
+
 # Refined 2.1.1
 
 ## From civilian to military slots : the shipyards
